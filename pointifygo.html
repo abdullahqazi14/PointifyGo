@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PointifyGO – Track. Ride. Arrive Smarter.</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background-color: #f8faff;
+      color: #333;
+      overflow-x: hidden;
+    }
+
+    header {
+      background-color: #1d4ed8;
+      color: white;
+      padding: 15px 60px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    header h1 {
+      font-size: 22px;
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 12px;
+      font-weight: 500;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 80px 20px;
+      background: linear-gradient(135deg, #1d4ed8, #3b82f6);
+      color: white;
+    }
+
+    .hero h2 {
+      font-size: 42px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      margin-bottom: 25px;
+    }
+
+    .hero button {
+      padding: 12px 28px;
+      border: none;
+      background: #22c55e;
+      color: white;
+      border-radius: 25px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    section {
+      padding: 60px 80px;
+      text-align: center;
+    }
+
+    h2 {
+      color: #eaff00;
+      margin-bottom: 20px;
+      font-size: 30px;
+    }
+
+    .features {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 30px;
+    }
+
+    .feature-box {
+      background: white;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      padding: 30px;
+      width: 280px;
+      text-align: center;
+    }
+
+    .feature-box img {
+      width: 60px;
+      margin-bottom: 10px;
+    }
+
+    .screenshots img {
+      width: 220px;
+      border-radius: 20px;
+      margin: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .map-section {
+      background-color: #e0f2fe;
+      border-radius: 15px;
+      padding: 50px;
+      text-align: center;
+      position: relative;
+    }
+
+    .map {
+      background: url('https://upload.wikimedia.org/wikipedia/commons/e/ec/Map_example.png') center/cover no-repeat;
+      width: 80%;
+      height: 400px;
+      margin: 0 auto;
+      border-radius: 15px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .bus {
+      width: 40px;
+      height: 40px;
+      background: url('https://cdn-icons-png.flaticon.com/512/826/826953.png') no-repeat center/contain;
+      position: absolute;
+      top: 50%;
+      left: 0%;
+      animation: moveBus 12s linear infinite;
+    }
+
+    @keyframes moveBus {
+      0% { left: 0%; top: 70%; }
+      25% { left: 25%; top: 40%; }
+      50% { left: 50%; top: 60%; }
+      75% { left: 75%; top: 35%; }
+      100% { left: 100%; top: 50%; }
+    }
+
+    .updates {
+      background-color: #e0f2fe;
+      border-radius: 15px;
+      padding: 40px;
+    }
+
+    .contact {
+      background-color: #1d4ed8;
+      color: white;
+      padding: 60px;
+    }
+
+    .contact input, .contact textarea {
+      width: 80%;
+      max-width: 400px;
+      padding: 10px;
+      margin: 10px;
+      border: none;
+      border-radius: 5px;
+    }
+
+    .contact button {
+      background-color: #22c55e;
+      border: none;
+      padding: 12px 25px;
+      color: white;
+      border-radius: 20px;
+      cursor: pointer;
+    }
+
+    footer {
+      background-color: #0f172a;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+    }
+
+    @media (max-width: 768px) {
+      section { padding: 40px 20px; }
+      .features { flex-direction: column; align-items: center; }
+      .map { width: 95%; height: 300px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>PointifyGO</h1>
+  <nav>
+    <a href="#features">Features</a>
+    <a href="#live">Live Map</a>
+    <a href="#updates">Future</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h2>Track. Ride. Arrive Smarter.</h2>
+  <p>PointifyGO helps university students track their transport, reserve seats, and save time.</p>
+  <button>Download App</button>
+</div>
+
+<section id="features">
+  <h2>Main Features</h2>
+  <div class="features">
+    <div class="feature-box">
+      <img src="https://cdn-icons-png.flaticon.com/512/684/684908.png" alt="">
+      <h3>Live Tracking</h3>
+      <p>Find your university point in real time and never miss a ride again.</p>
+    </div>
+    <div class="feature-box">
+      <img src="https://cdn-icons-png.flaticon.com/512/1828/1828919.png" alt="">
+      <h3>Seat Availability</h3>
+      <p>Check if your point is full before you even reach the stop.</p>
+    </div>
+    <div class="feature-box">
+      <img src="https://cdn-icons-png.flaticon.com/512/2331/2331966.png" alt="">
+      <h3>Smart Reservation</h3>
+      <p>Reserve your seat and relax. PointifyGO keeps your spot safe.</p>
+    </div>
+  </div>
+</section>
+
+<section id="live" class="map-section">
+  <h2>Live Tracking Demo</h2>
+  <p>Watch buses move live across campus routes (simulation preview).</p>
+  <div class="map">
+    <div class="bus"></div>
+  </div>
+</section>
+
+<section id="updates" class="updates">
+  <h2>Future Updates</h2>
+  <p>We’re constantly innovating to make campus travel easier:</p>
+  <ul style="list-style: none; padding: 0;">
+    <li>✅ Advance seat booking system</li>
+    <li>✅ AI-based timing predictions</li>
+    <li>✅ Driver and management panels</li>
+    <li>✅ Route suggestions based on user data</li>
+  </ul>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact Us</h2>
+  <p>Have questions or suggestions? Reach out below.</p>
+  <input type="text" placeholder="Your Name"><br>
+  <input type="email" placeholder="Your Email"><br>
+  <textarea rows="4" placeholder="Message"></textarea><br>
+  <button>Send Message</button>
+</section>
+
+<footer>
+  © 2025 PointifyGO. Built by University of Sindh – Department of IT.
+</footer>
+
+</body>
+</html>
